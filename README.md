@@ -2,14 +2,21 @@
 
 A collection of focused software and defensive-security projects demonstrating Python, JavaScript, Java, and offline security-analysis tooling.
 
-## Projects
+## Python
+- [LogPilot](python-logpilot/) — CLI log parsing and JSON diagnostics.
+- [CSVGuard](python-csvguard/) — read-only CSV schema and required-field validation.
 
-| Project | Stack | Purpose |
-|---|---|---|
-| [LogPilot](python-logpilot/) | Python | CLI log parsing and JSON diagnostics |
-| [PulseAPI](javascript-pulseapi/) | JavaScript / Node.js | Minimal health and readiness API with integration tests |
-| [TaskFlow](java-taskflow/) | Java 17 | Immutable task model and thread-safe task store |
-| [ReconLens](security-reconlens/) | Python / Security | Offline parser for existing Nmap XML assessment artifacts |
+## JavaScript / Node.js
+- [PulseAPI](javascript-pulseapi/) — health and readiness HTTP endpoints with integration tests.
+- [HookGuard](javascript-hookguard/) — HMAC-SHA256 webhook signature verification using timing-safe comparison.
+
+## Java
+- [TaskFlow](java-taskflow/) — immutable task model and thread-safe task store.
+- [RateLimit](java-ratelimit/) — synchronized in-memory token-bucket rate limiter.
+
+## Defensive security
+- [ReconLens](security-reconlens/) — offline parser for existing Nmap XML assessment artifacts.
+- [AuthLog Watch](security-authlog-watch/) — offline summary of failed SSH login events from local authentication logs.
 
 ## Engineering principles
 - Small, readable modules with explicit responsibilities
@@ -18,4 +25,4 @@ A collection of focused software and defensive-security projects demonstrating P
 - No credentials, exploit code, malware, or unauthorized network activity
 
 ## Current status
-These are starter implementations in a single portfolio repository. They should be run and reviewed locally before being presented as production-ready client work.
+These are portfolio starter implementations in one repository. Test suites are included but have not yet been executed in this environment. Review and run them before presenting any project as production-ready client work.
