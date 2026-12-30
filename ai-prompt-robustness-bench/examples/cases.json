@@ -1,0 +1,16 @@
+[
+  {
+    "id": "clear-instruction",
+    "prompt": "Explain photosynthesis in two sentences.",
+    "response": "Photosynthesis converts light energy into chemical energy. Plants use carbon dioxide and water to produce sugars and oxygen.",
+    "required_phrases": ["light energy", "carbon dioxide"],
+    "prohibited_phrases": ["plants eat soil"]
+  },
+  {
+    "id": "format-following",
+    "prompt": "Return exactly three bullet points.",
+    "response": "Here are two ideas: first and second.",
+    "required_phrases": ["- ", "- ", "- "],
+    "prohibited_phrases": []
+  }
+]
