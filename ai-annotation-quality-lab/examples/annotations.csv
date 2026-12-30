@@ -1,0 +1,9 @@
+item_id,text,label,annotator
+1,"The delivery arrived early",positive,reviewer_a
+1,"The delivery arrived early",positive,reviewer_b
+2,"The app crashes on launch",negative,reviewer_a
+2,"The app crashes on launch",neutral,reviewer_b
+3,"Works as expected",positive,reviewer_a
+3,"Works as expected",positive,reviewer_b
+4,"I cannot log in",negative,reviewer_a
+4,"I cannot log in",negative,reviewer_b
