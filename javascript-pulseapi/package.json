@@ -1,0 +1,12 @@
+{
+  "name": "pulseapi",
+  "version": "1.0.0",
+  "private": false,
+  "description": "A small Node.js API health and readiness utility.",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=20" }
+}
