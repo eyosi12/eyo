@@ -1,6 +1,9 @@
-# Engineering Portfolio
+# AI Training & Software Engineering Portfolio
 
-A collection of focused software and defensive-security projects demonstrating Python, JavaScript, Java, and offline security-analysis tooling.
+A practical portfolio for AI response evaluation, data-quality work, software development, automation, and defensive security.
+
+## AI training and evaluation
+- [AI Response Evaluator](ai-response-evaluator/) — human-in-the-loop rubric scoring, review validation, evidence notes, and evaluation summaries.
 
 ## Python
 - [LogPilot](python-logpilot/) — CLI log parsing and JSON diagnostics.
@@ -18,11 +21,19 @@ A collection of focused software and defensive-security projects demonstrating P
 - [ReconLens](security-reconlens/) — offline parser for existing Nmap XML assessment artifacts.
 - [AuthLog Watch](security-authlog-watch/) — offline summary of failed SSH login events from local authentication logs.
 
+## Target work
+- AI response evaluation and quality review
+- Rubric design and annotation consistency
+- Factuality, relevance, completeness, clarity, and safety assessment
+- Python automation and data validation
+- JavaScript / Node.js and Java development
+- Defensive security log and scan-artifact analysis
+
 ## Engineering principles
 - Small, readable modules with explicit responsibilities
 - Automated tests alongside implementation
-- Clear scope and limitations in each project
+- Evidence-based evaluation and clear project limitations
 - No credentials, exploit code, malware, or unauthorized network activity
 
-## Current status
-These are portfolio starter implementations in one repository. Test suites are included but have not yet been executed in this environment. Review and run them before presenting any project as production-ready client work.
+## Transparency
+Projects in this repository are portfolio starter implementations. Test suites are included but have not all been executed in a verified CI environment. The AI evaluation tool organizes human judgments; it does not train or fine-tune a model. No client work, paid experience, or professional certification is claimed here.
